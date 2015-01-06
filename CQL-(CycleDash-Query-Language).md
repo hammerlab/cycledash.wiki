@@ -14,7 +14,7 @@ A > 10 AND B = "hello world"
 ## Regular expressions
 ```sql
 reference RLIKE '^....$'  % matches 3 base pair deletions 
-alternate RLIKE '^....$'  % matches 3 base pair additions
+alternates RLIKE '^....$'  % matches 3 base pair additions
 ```
 
 ## Range restrictions
