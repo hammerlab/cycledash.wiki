@@ -1,5 +1,5 @@
 Next to the "Open Pileup Viewer" link, there is a link to load data in IGV:
-![igv link](https://cloud.githubusercontent.com/assets/98301/6420400/c04a0f3a-be93-11e4-996a-a6c49db5ca98.png)
+![IGV Link](http://screencast.com/t/YL9nfwI0XzU)
 
 When properly configured, these will load the VCF and BAM(s) for the current run in IGV and jump to the selected variant's locus.
 
